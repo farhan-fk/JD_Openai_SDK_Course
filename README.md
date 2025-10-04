@@ -297,6 +297,6 @@ Upon completing all modules, you'll have comprehensive knowledge of:
 
 *Happy Learning! 🚀*
 
-**Course Maintainer**: [Your Name]  
+**Course Maintainer**: [Farhan Khan]  
 **Last Updated**: October 2025  
 **Version**: 1.0
