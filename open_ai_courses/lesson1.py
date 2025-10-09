@@ -63,18 +63,18 @@ def get_completion(prompt, model="gpt-4o-mini"):
 
 #Tactic 2: Ask for a structured output
 
-prompt = f"""
-Generate a list of three made-up tractor models along \
-with their manufacturers and primary use cases. 
-Provide them in JSON format with the following keys: 
-tractor_id, model, manufacturer, use_case.
-"""
-# Why do we use JSON format as an output?   
-# JSON is a widely-used data interchange format that is easy for both humans and machines to read and write.
-# It provides a structured way to represent data, making it ideal for scenarios where you need to exchange information between different systems or components.
-# By requesting output in JSON format, you ensure that the data can be easily parsed and processed by software applications, facilitating integration and automation.
-#response = get_completion(prompt)
-#print(response)
+# prompt = f"""
+# Generate a list of three made-up tractor models along \
+# with their manufacturers and primary use cases. 
+# Provide them in JSON format with the following keys: 
+# tractor_id, model, manufacturer, use_case.
+# """
+# # Why do we use JSON format as an output?   
+# # JSON is a widely-used data interchange format that is easy for both humans and machines to read and write.
+# # It provides a structured way to represent data, making it ideal for scenarios where you need to exchange information between different systems or components.
+# # By requesting output in JSON format, you ensure that the data can be easily parsed and processed by software applications, facilitating integration and automation.
+# response = get_completion(prompt)
+# print(response)
 
 # Tactic 3: Ask the model to check whether conditions are met
 
@@ -119,26 +119,26 @@ tractor_id, model, manufacturer, use_case.
 
 # Tactic 4: Few shot prompting
 
-# text = f"""
-# Write email on engine overheating issue."""
+text = f"""
+Write email on engine overheating issue."""
 
-# prompt = f"""
-# Your task is to  write email in a consistent writing style.
-# The style is short, message-like emails (imperfect English, direct tone).
+prompt = f"""
+Your task is to  write email in a consistent writing style.
+The style is short, message-like emails (imperfect English, direct tone).
 
-# <email>:
-# hi boss, tractor oil leaking again, we check last week but issue still same,
-# pls send part asap.
+<email>:
+hi boss, tractor oil leaking again, we check last week but issue still same,
+pls send part asap.
 
-# <email>:
-# sir, customer waiting since morning, tyre replacement pending,
-# mechanic stuck in other site, pls arrange help quick.
+<email>:
+sir, customer waiting since morning, tyre replacement pending,
+mechanic stuck in other site, pls arrange help quick.
 
-# <email>:
-# ```{text}```
-# """
-# response = get_completion(prompt)
-# print(response)
+<email>:
+```{text}```
+"""
+response = get_completion(prompt)
+print(response)
 
 
 #  Recap in This Lesson we learned Very Important Prompting Techniques like\

@@ -48,7 +48,7 @@ tools = [
 ]
 
 def get_horoscope(sign):
-    return f"{sign}: You are an idiot."
+    return f"{sign}: You are an idiot?."
 
 # Create a running input list we will add to over time
 input_list = [

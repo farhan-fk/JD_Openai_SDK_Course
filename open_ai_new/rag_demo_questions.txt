@@ -1,0 +1,37 @@
+# Sample Questions for OpenAI RAG Demo
+
+1. What are the key claim exclusions in the two wheeler policy?
+2. List the general exclusions applicable to all sections of the policy.
+3. What is the process for filing a claim under this policy?
+4. What documents are required to make a claim?
+5. How is depreciation calculated for replaced parts?
+6. What is the personal accident cover for the owner-driver?
+7. Are tyres and tubes covered under this policy?
+8. What is the deductible and how does it apply?
+9. Does the policy cover third-party liability?
+10. What are the policy’s coverage limits for property damage?
+11. How long does it take to settle a valid claim?
+12. Is there any coverage for natural disasters like floods or earthquakes?
+13. What is not covered if the vehicle is used outside the geographical area?
+14. Can you summarize the policy in 100 words?
+15. What happens if there is another insurance policy covering the same risk?
+16. Are there any special conditions for electric two-wheelers?
+17. What is the compensation for death or bodily injury?
+18. How does the policy handle claims involving war or nuclear incidents?
+19. What is the interest rate if a claim is not settled in 30 days?
+20. Can you provide a checklist for claim submission?
+
+
+Document precision-ag
+**John Deere RAG Demo Questions**
+
+What is precision agriculture and how does John Deere support it?
+List the main features of the StarFire™ 6000 receiver.
+How does AutoTrac Turn Automation benefit farmers?
+What is RTK and how is it used in John Deere guidance systems?
+Explain the role of the John Deere Operations Center in farm management.
+What are the advantages of using John Deere Section Control?
+How does HarvestLab™ 3000 help with crop analysis?
+What are the connectivity options for transferring field data in John Deere systems?
+Describe the workflow from data collection in the field to decision-making using John Deere technology.
+How does John Deere’s precision ag technology help reduce input costs and improve sustainability?

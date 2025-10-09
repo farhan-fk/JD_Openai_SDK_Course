@@ -11,7 +11,7 @@ client = OpenAI()
 
 response = client.responses.create(
     model="gpt-4o-mini",
-    input="Generate an image of green John Deere Tractor Farming on Mars",
+    input="Generate an image of green John Deere Tractor Farming on Jupiter",
     tools=[{"type": "image_generation"}],
 )
 

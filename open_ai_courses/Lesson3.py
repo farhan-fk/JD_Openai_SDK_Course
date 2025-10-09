@@ -21,12 +21,21 @@ def get_completion(prompt, model="gpt-4o-mini"):
     return response.choices[0].message.content
 
 call_transcript = """\
-Agent: Hello, this is John Deere support. How may I help?
-Customer: My tractor engine overheats after 20 minutes.
-Agent: Did you check coolant level?
-Customer: Yes, it’s very low.
-Agent: Please refill coolant and clean radiator fins.
-Customer: Okay, I’ll try that. Thanks.
+Agent: Thank you for calling John Deere support, this is Melissa. How may I help you today?
+Customer: I’m honestly very frustrated! My tractor just stopped working in the middle of the field again — this is the third time this month!
+Agent: I’m sorry to hear that, sir. Could you tell me the model number and what exactly happened before it stopped?
+Customer: It’s the 5075E model. I was plowing for barely 10 minutes and the engine just died — no warning, nothing!
+Agent: I understand how frustrating that must be. Did any warning lights appear on the dashboard before the engine stopped?
+Customer: No lights, nothing! I already told your technician last week, and they said it was fixed. Clearly, it’s not!
+Agent: I apologize for the repeated issue. Let me check your service history… yes, it shows a fuel pump replacement last week.
+Customer: Exactly! And now it’s dead again! Are you people even checking the real problem or just guessing?
+Agent: I assure you, sir, we take every case seriously. We might need to send another technician for a full diagnostic.
+Customer: Another technician? That’ll take days! I’m losing time and money here. I need this fixed now!
+Agent: I completely understand, but unfortunately, on-site visits are scheduled based on availability. The earliest I can arrange is Friday.
+Customer: Friday?! That’s five days away! This is ridiculous. I want to speak to a supervisor right now.
+Agent: I can escalate your case, but it might take a few minutes to connect you. Would you like me to initiate that?
+Customer: Do it. I’ve had enough of temporary fixes and delays. This machine is under warranty, and I expect proper service.
+Agent: Understood, sir. I’ll transfer your call to my supervisor immediately. Please hold.
 """
 # Priniciple 2: Give model time to think
 # Specify step-by-step tasks also called as chain-of-thought prompting, below is an example of that

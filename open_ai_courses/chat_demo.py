@@ -1,7 +1,10 @@
 from openai import OpenAI
+import os
+from dotenv import load_dotenv
+load_dotenv()
 
 # Hardcoded API key (NOT recommended for production)
-client = OpenAI(api_key="your-api-key-here")
+client = OpenAI()
 
 print("Chat started (type 'exit' to quit)\n")
 
